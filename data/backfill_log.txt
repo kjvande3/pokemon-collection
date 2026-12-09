@@ -1,4 +1,4 @@
-Last backfill run: 2026-12-08T01:08:05-06:00
+Last backfill run: 2026-12-08T23:50:54-06:00
   TCGplayer history for 126089: 42 weekly prices (2023-04-24 to 2026-10-05)
   TCGplayer history for 194729: 183 weekly prices (2023-04-17 to 2026-10-12)
   TCGplayer history for 216856: 42 weekly prices (2023-04-17 to 2026-10-05)
