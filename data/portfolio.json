@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:22:45+00:00",
+  "generated_at": "2026-12-26T01:14:49+00:00",
   "status": {
     "cardmarket": "ok",
     "tcgplayer": "ok"
@@ -11,9 +11,9 @@
   "totals": {
     "cost": 38677.35,
     "cost_priced": 38677.35,
-    "value": 127368.52,
-    "gain": 88691.17,
-    "gain_pct": 229.3,
+    "value": 127489.21,
+    "gain": 88811.86,
+    "gain_pct": 229.6,
     "units": 81,
     "products": 68,
     "priced_products": 68
@@ -121,12 +121,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 130.33,
-          "unit_price": 130.33,
+          "price": 134.84,
+          "unit_price": 134.84,
           "multiplier": 1,
           "basis": "market",
           "low": 114.98,
-          "mid": 174.99,
+          "mid": 175.0,
           "url": "https://www.tcgplayer.com/product/668496/pokemon-me-ascended-heroes-ascended-heroes-elite-trainer-box",
           "matched_name": "Ascended Heroes Elite Trainer Box",
           "confidence": 1.0,
@@ -144,11 +144,11 @@
           "counted": true
         }
       },
-      "market": 127.97,
-      "value": 127.97,
-      "gain": -2.03,
-      "gain_pct": -1.6,
-      "spread_pct": 3.7,
+      "market": 130.22,
+      "value": 130.22,
+      "gain": 0.22,
+      "gain_pct": 0.2,
+      "spread_pct": 7.1,
       "flags": []
     },
     {
@@ -165,12 +165,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/194729_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 6395.1,
-          "unit_price": 639.51,
+          "price": 6397.1,
+          "unit_price": 639.71,
           "multiplier": 10,
           "basis": "market",
           "low": 630.0,
-          "mid": 715.0,
+          "mid": 712.98,
           "url": "https://www.tcgplayer.com/product/194729/pokemon-hidden-fates-hidden-fates-elite-trainer-box",
           "matched_name": "10 \u00d7 Hidden Fates Elite Trainer Box",
           "confidence": 1.0,
@@ -188,10 +188,10 @@
           "counted": true
         }
       },
-      "market": 5951.51,
-      "value": 5951.51,
-      "gain": 4573.65,
-      "gain_pct": 331.9,
+      "market": 5952.51,
+      "value": 5952.51,
+      "gain": 4574.65,
+      "gain_pct": 332.0,
       "spread_pct": 14.9,
       "flags": []
     },
@@ -209,12 +209,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/247671_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2858.4,
-          "unit_price": 285.84,
+          "price": 2879.5,
+          "unit_price": 287.95,
           "multiplier": 10,
           "basis": "market",
           "low": 344.99,
-          "mid": 424.99,
+          "mid": 424.25,
           "url": "https://www.tcgplayer.com/product/247671/pokemon-swsh08-fusion-strike-fusion-strike-elite-trainer-box",
           "matched_name": "10 \u00d7 Fusion Strike Elite Trainer Box",
           "confidence": 1.0,
@@ -232,11 +232,11 @@
           "counted": true
         }
       },
-      "market": 3135.59,
-      "value": 3135.59,
-      "gain": 2845.71,
-      "gain_pct": 981.7,
-      "spread_pct": 17.7,
+      "market": 3146.14,
+      "value": 3146.14,
+      "gain": 2856.26,
+      "gain_pct": 985.3,
+      "spread_pct": 17.0,
       "flags": []
     },
     {
@@ -336,7 +336,7 @@
           "multiplier": 1,
           "basis": "market",
           "low": 140.0,
-          "mid": 189.92,
+          "mid": 194.96,
           "url": "https://www.tcgplayer.com/product/265527/pokemon-swsh10-astral-radiance-astral-radiance-elite-trainer-box",
           "matched_name": "Astral Radiance Elite Trainer Box",
           "confidence": 1.0,
@@ -459,8 +459,8 @@
           "unit_price": 184.35,
           "multiplier": 1,
           "basis": "market",
-          "low": 214.95,
-          "mid": 225.99,
+          "low": 209.99,
+          "mid": 225.0,
           "url": "https://www.tcgplayer.com/product/270708/pokemon-pokemon-go-pokemon-go-elite-trainer-box",
           "matched_name": "Pokemon GO Elite Trainer Box",
           "confidence": 1.0,
@@ -501,12 +501,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/229284_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 119.78,
-          "unit_price": 119.78,
+          "price": 119.38,
+          "unit_price": 119.38,
           "multiplier": 1,
           "basis": "market",
           "low": 114.0,
-          "mid": 146.86,
+          "mid": 149.98,
           "url": "https://www.tcgplayer.com/product/229284/pokemon-swsh05-battle-styles-battle-styles-elite-trainer-box-single-strike-urshifu-red",
           "matched_name": "Battle Styles Elite Trainer Box [Single Strike Urshifu] (Red)",
           "confidence": 1.0,
@@ -514,10 +514,10 @@
         },
         "cardmarket": null
       },
-      "market": 119.78,
-      "value": 119.78,
-      "gain": 89.9,
-      "gain_pct": 300.9,
+      "market": 119.38,
+      "value": 119.38,
+      "gain": 89.5,
+      "gain_pct": 299.5,
       "spread_pct": null,
       "flags": []
     },
@@ -583,7 +583,7 @@
           "unit_price": 2278.72,
           "multiplier": 1,
           "basis": "market",
-          "low": 2150.0,
+          "low": 2146.0,
           "mid": 2999.99,
           "url": "https://www.tcgplayer.com/product/242436/pokemon-swsh07-evolving-skies-evolving-skies-booster-box",
           "matched_name": "Evolving Skies Booster Box",
@@ -628,7 +628,7 @@
           "multiplier": 144,
           "basis": "market",
           "low": 19.0,
-          "mid": 25.69,
+          "mid": 22.99,
           "url": "https://www.tcgplayer.com/product/256125/pokemon-swsh09-brilliant-stars-brilliant-stars-sleeved-booster-pack",
           "matched_name": "144 \u00d7 Brilliant Stars Sleeved Booster Pack",
           "confidence": 1.0,
@@ -735,12 +735,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/277335_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 221.98,
-          "unit_price": 221.98,
+          "price": 223.18,
+          "unit_price": 223.18,
           "multiplier": 1,
           "basis": "market",
           "low": 230.0,
-          "mid": 279.95,
+          "mid": 277.97,
           "url": "https://www.tcgplayer.com/product/277335/pokemon-swsh11-lost-origin-lost-origin-elite-trainer-box",
           "matched_name": "Lost Origin Elite Trainer Box",
           "confidence": 1.0,
@@ -758,11 +758,11 @@
           "counted": true
         }
       },
-      "market": 214.13,
-      "value": 214.13,
-      "gain": 184.25,
-      "gain_pct": 616.6,
-      "spread_pct": 7.3,
+      "market": 214.74,
+      "value": 214.74,
+      "gain": 184.86,
+      "gain_pct": 618.7,
+      "spread_pct": 7.9,
       "flags": []
     },
     {
@@ -779,12 +779,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/216856_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 141.3,
-          "unit_price": 141.3,
+          "price": 143.3,
+          "unit_price": 143.3,
           "multiplier": 1,
           "basis": "market",
-          "low": 134.98,
-          "mid": 197.0,
+          "low": 179.99,
+          "mid": 200.0,
           "url": "https://www.tcgplayer.com/product/216856/pokemon-swsh03-darkness-ablaze-darkness-ablaze-elite-trainer-box",
           "matched_name": "Darkness Ablaze Elite Trainer Box",
           "confidence": 1.0,
@@ -802,11 +802,11 @@
           "counted": true
         }
       },
-      "market": 125.61,
-      "value": 125.61,
-      "gain": 95.66,
-      "gain_pct": 319.4,
-      "spread_pct": 25.0,
+      "market": 126.61,
+      "value": 126.61,
+      "gain": 96.66,
+      "gain_pct": 322.7,
+      "spread_pct": 26.4,
       "flags": [
         "sources_disagree"
       ]
@@ -825,12 +825,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/221752_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 139.39,
-          "unit_price": 139.39,
+          "price": 139.2,
+          "unit_price": 139.2,
           "multiplier": 1,
           "basis": "market",
-          "low": 147.89,
-          "mid": 187.31,
+          "low": 153.72,
+          "mid": 199.99,
           "url": "https://www.tcgplayer.com/product/221752/pokemon-swsh04-vivid-voltage-vivid-voltage-elite-trainer-box",
           "matched_name": "Vivid Voltage Elite Trainer Box",
           "confidence": 1.0,
@@ -848,11 +848,11 @@
           "counted": true
         }
       },
-      "market": 141.34,
-      "value": 141.34,
-      "gain": 106.39,
-      "gain_pct": 304.4,
-      "spread_pct": 2.8,
+      "market": 141.25,
+      "value": 141.25,
+      "gain": 106.3,
+      "gain_pct": 304.1,
+      "spread_pct": 2.9,
       "flags": []
     },
     {
@@ -874,7 +874,7 @@
           "multiplier": 2,
           "basis": "market",
           "low": 287.0,
-          "mid": 372.5,
+          "mid": 344.99,
           "url": "https://www.tcgplayer.com/product/126089/pokemon-sm-base-set-sun-and-moon-elite-trainer-box-solgaleo",
           "matched_name": "2 \u00d7 Sun & Moon Elite Trainer Box [Solgaleo]",
           "confidence": 1.0,
@@ -950,12 +950,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/265519_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2439.78,
-          "unit_price": 406.63,
+          "price": 2445.54,
+          "unit_price": 407.59,
           "multiplier": 6,
           "basis": "market",
           "low": 429.0,
-          "mid": 474.07,
+          "mid": 475.0,
           "url": "https://www.tcgplayer.com/product/265519/pokemon-swsh10-astral-radiance-astral-radiance-booster-box",
           "matched_name": "6 \u00d7 Astral Radiance Booster Box",
           "confidence": 1.0,
@@ -973,11 +973,11 @@
           "counted": true
         }
       },
-      "market": 2267.69,
-      "value": 2267.69,
-      "gain": 1731.75,
-      "gain_pct": 323.1,
-      "spread_pct": 15.2,
+      "market": 2270.57,
+      "value": 2270.57,
+      "gain": 1734.63,
+      "gain_pct": 323.7,
+      "spread_pct": 15.4,
       "flags": []
     },
     {
@@ -999,7 +999,7 @@
           "multiplier": 1,
           "basis": "market",
           "low": 140.0,
-          "mid": 189.92,
+          "mid": 194.96,
           "url": "https://www.tcgplayer.com/product/265527/pokemon-swsh10-astral-radiance-astral-radiance-elite-trainer-box",
           "matched_name": "Astral Radiance Elite Trainer Box",
           "confidence": 1.0,
@@ -1045,7 +1045,7 @@
           "multiplier": 3,
           "basis": "market",
           "low": 789.0,
-          "mid": 870.92,
+          "mid": 871.59,
           "url": "https://www.tcgplayer.com/product/475648/pokemon-swsh-crown-zenith-crown-zenith-premium-figure-collection-set-of-2",
           "matched_name": "3 \u00d7 Crown Zenith Premium Figure Collection [Set of 2]",
           "confidence": 1.0,
@@ -1169,7 +1169,7 @@
           "multiplier": 10,
           "basis": "market",
           "low": 339.99,
-          "mid": 419.87,
+          "mid": 419.73,
           "url": "https://www.tcgplayer.com/product/453470/pokemon-swsh-crown-zenith-crown-zenith-elite-trainer-box",
           "matched_name": "10 \u00d7 Crown Zenith Elite Trainer Box",
           "confidence": 1.0,
@@ -1248,7 +1248,7 @@
           "multiplier": 10,
           "basis": "market",
           "low": 138.82,
-          "mid": 162.72,
+          "mid": 162.35,
           "url": "https://www.tcgplayer.com/product/478335/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-elite-trainer-box-koraidon",
           "matched_name": "10 \u00d7 Scarlet & Violet Elite Trainer Box [Koraidon]",
           "confidence": 1.0,
@@ -1289,12 +1289,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/476452_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1808.82,
-          "unit_price": 301.47,
+          "price": 1809.06,
+          "unit_price": 301.51,
           "multiplier": 6,
           "basis": "market",
-          "low": 290.99,
-          "mid": 349.99,
+          "low": 295.43,
+          "mid": 350.0,
           "url": "https://www.tcgplayer.com/product/476452/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-booster-box",
           "matched_name": "6 \u00d7 Scarlet & Violet Booster Box",
           "confidence": 0.9,
@@ -1312,9 +1312,9 @@
           "counted": true
         }
       },
-      "market": 1545.63,
-      "value": 1545.63,
-      "gain": 830.68,
+      "market": 1545.75,
+      "value": 1545.75,
+      "gain": 830.8,
       "gain_pct": 116.2,
       "spread_pct": 34.1,
       "flags": [
@@ -1340,7 +1340,7 @@
           "multiplier": 10,
           "basis": "market",
           "low": 140.0,
-          "mid": 189.92,
+          "mid": 194.96,
           "url": "https://www.tcgplayer.com/product/265527/pokemon-swsh10-astral-radiance-astral-radiance-elite-trainer-box",
           "matched_name": "10 \u00d7 Astral Radiance Elite Trainer Box",
           "confidence": 1.0,
@@ -1381,12 +1381,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/277335_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2219.8,
-          "unit_price": 221.98,
+          "price": 2231.8,
+          "unit_price": 223.18,
           "multiplier": 10,
           "basis": "market",
           "low": 230.0,
-          "mid": 279.95,
+          "mid": 277.97,
           "url": "https://www.tcgplayer.com/product/277335/pokemon-swsh11-lost-origin-lost-origin-elite-trainer-box",
           "matched_name": "10 \u00d7 Lost Origin Elite Trainer Box",
           "confidence": 1.0,
@@ -1404,11 +1404,11 @@
           "counted": true
         }
       },
-      "market": 2141.32,
-      "value": 2141.32,
-      "gain": 1802.55,
-      "gain_pct": 532.1,
-      "spread_pct": 7.3,
+      "market": 2147.32,
+      "value": 2147.32,
+      "gain": 1808.55,
+      "gain_pct": 533.9,
+      "spread_pct": 7.9,
       "flags": []
     },
     {
@@ -1425,12 +1425,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/247671_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2858.4,
-          "unit_price": 285.84,
+          "price": 2879.5,
+          "unit_price": 287.95,
           "multiplier": 10,
           "basis": "market",
           "low": 344.99,
-          "mid": 424.99,
+          "mid": 424.25,
           "url": "https://www.tcgplayer.com/product/247671/pokemon-swsh08-fusion-strike-fusion-strike-elite-trainer-box",
           "matched_name": "10 \u00d7 Fusion Strike Elite Trainer Box",
           "confidence": 1.0,
@@ -1448,11 +1448,11 @@
           "counted": true
         }
       },
-      "market": 3135.59,
-      "value": 3135.59,
-      "gain": 2811.77,
-      "gain_pct": 868.3,
-      "spread_pct": 17.7,
+      "market": 3146.14,
+      "value": 3146.14,
+      "gain": 2822.32,
+      "gain_pct": 871.6,
+      "spread_pct": 17.0,
       "flags": []
     },
     {
@@ -1513,12 +1513,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/265519_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2439.78,
-          "unit_price": 406.63,
+          "price": 2445.54,
+          "unit_price": 407.59,
           "multiplier": 6,
           "basis": "market",
           "low": 429.0,
-          "mid": 474.07,
+          "mid": 475.0,
           "url": "https://www.tcgplayer.com/product/265519/pokemon-swsh10-astral-radiance-astral-radiance-booster-box",
           "matched_name": "6 \u00d7 Astral Radiance Booster Box",
           "confidence": 1.0,
@@ -1536,11 +1536,11 @@
           "counted": true
         }
       },
-      "market": 2267.69,
-      "value": 2267.69,
-      "gain": 1535.29,
-      "gain_pct": 209.6,
-      "spread_pct": 15.2,
+      "market": 2270.57,
+      "value": 2270.57,
+      "gain": 1538.17,
+      "gain_pct": 210.0,
+      "spread_pct": 15.4,
       "flags": []
     },
     {
@@ -1606,7 +1606,7 @@
           "multiplier": 3,
           "basis": "market",
           "low": 789.0,
-          "mid": 870.92,
+          "mid": 871.59,
           "url": "https://www.tcgplayer.com/product/475648/pokemon-swsh-crown-zenith-crown-zenith-premium-figure-collection-set-of-2",
           "matched_name": "3 \u00d7 Crown Zenith Premium Figure Collection [Set of 2]",
           "confidence": 1.0,
@@ -1674,7 +1674,7 @@
           "multiplier": 6,
           "basis": "market",
           "low": 268.53,
-          "mid": 329.63,
+          "mid": 329.97,
           "url": "https://www.tcgplayer.com/product/229277/pokemon-swsh05-battle-styles-battle-styles-booster-box",
           "matched_name": "6 \u00d7 Battle Styles Booster Box",
           "confidence": 1.0,
@@ -1717,7 +1717,7 @@
           "unit_price": 789.73,
           "multiplier": 6,
           "basis": "market",
-          "low": 803.0,
+          "low": 799.0,
           "mid": 999.99,
           "url": "https://www.tcgplayer.com/product/277324/pokemon-swsh11-lost-origin-lost-origin-booster-box",
           "matched_name": "6 \u00d7 Lost Origin Booster Box",
@@ -1832,8 +1832,8 @@
           "unit_price": 328.38,
           "multiplier": 1,
           "basis": "market",
-          "low": 310.29,
-          "mid": 362.48,
+          "low": 320.0,
+          "mid": 375.0,
           "url": "https://www.tcgplayer.com/product/221313/pokemon-swsh04-vivid-voltage-vivid-voltage-booster-box",
           "matched_name": "Vivid Voltage Booster Box",
           "confidence": 1.0,
@@ -1872,12 +1872,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/493975_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 474.68,
-          "unit_price": 474.68,
+          "price": 476.44,
+          "unit_price": 476.44,
           "multiplier": 1,
           "basis": "market",
           "low": 468.74,
-          "mid": 575.0,
+          "mid": 578.5,
           "url": "https://www.tcgplayer.com/product/493975/pokemon-sv02-paldea-evolved-paldea-evolved-booster-box",
           "matched_name": "Paldea Evolved Booster Box",
           "confidence": 1.0,
@@ -1895,11 +1895,11 @@
           "counted": true
         }
       },
-      "market": 385.52,
-      "value": 385.52,
-      "gain": 265.57,
-      "gain_pct": 221.4,
-      "spread_pct": 46.3,
+      "market": 386.4,
+      "value": 386.4,
+      "gain": 266.45,
+      "gain_pct": 222.1,
+      "spread_pct": 46.6,
       "flags": [
         "sources_disagree"
       ]
@@ -1918,12 +1918,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/493974_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 197.86,
-          "unit_price": 197.86,
+          "price": 200.34,
+          "unit_price": 200.34,
           "multiplier": 1,
           "basis": "market",
           "low": 200.0,
-          "mid": 239.98,
+          "mid": 238.44,
           "url": "https://www.tcgplayer.com/product/493974/pokemon-sv02-paldea-evolved-paldea-evolved-elite-trainer-box",
           "matched_name": "Paldea Evolved Elite Trainer Box",
           "confidence": 1.0,
@@ -1941,11 +1941,11 @@
           "counted": true
         }
       },
-      "market": 181.65,
-      "value": 181.65,
-      "gain": 141.7,
-      "gain_pct": 354.7,
-      "spread_pct": 17.8,
+      "market": 182.89,
+      "value": 182.89,
+      "gain": 142.94,
+      "gain_pct": 357.8,
+      "spread_pct": 19.1,
       "flags": []
     },
     {
@@ -1997,12 +1997,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/502001_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 450.84,
-          "unit_price": 75.14,
+          "price": 454.62,
+          "unit_price": 75.77,
           "multiplier": 6,
           "basis": "market",
-          "low": 71.0,
-          "mid": 85.95,
+          "low": 75.75,
+          "mid": 87.5,
           "url": "https://www.tcgplayer.com/product/502001/pokemon-sv-scarlet-and-violet-151-151-poster-collection",
           "matched_name": "6 \u00d7 151 Poster Collection",
           "confidence": 1.0,
@@ -2020,11 +2020,11 @@
           "counted": true
         }
       },
-      "market": 448.12,
-      "value": 448.12,
-      "gain": 363.17,
-      "gain_pct": 427.5,
-      "spread_pct": 1.2,
+      "market": 450.01,
+      "value": 450.01,
+      "gain": 365.06,
+      "gain_pct": 429.7,
+      "spread_pct": 2.0,
       "flags": []
     },
     {
@@ -2041,12 +2041,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/502005_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 3194.28,
-          "unit_price": 798.57,
+          "price": 3203.08,
+          "unit_price": 800.77,
           "multiplier": 4,
           "basis": "market",
           "low": 799.99,
-          "mid": 1079.99,
+          "mid": 1072.5,
           "url": "https://www.tcgplayer.com/product/502005/pokemon-sv-scarlet-and-violet-151-151-ultra-premium-collection",
           "matched_name": "4 \u00d7 151 Ultra-Premium Collection",
           "confidence": 1.0,
@@ -2064,11 +2064,11 @@
           "counted": true
         }
       },
-      "market": 2970.29,
-      "value": 2970.29,
-      "gain": 2500.34,
-      "gain_pct": 532.0,
-      "spread_pct": 15.1,
+      "market": 2974.69,
+      "value": 2974.69,
+      "gain": 2504.74,
+      "gain_pct": 533.0,
+      "spread_pct": 15.4,
       "flags": []
     },
     {
@@ -2085,8 +2085,8 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/503313_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 4853.0,
-          "unit_price": 485.3,
+          "price": 4855.4,
+          "unit_price": 485.54,
           "multiplier": 10,
           "basis": "market",
           "low": 487.98,
@@ -2108,10 +2108,10 @@
           "counted": true
         }
       },
-      "market": 4536.57,
-      "value": 4536.57,
-      "gain": 4066.62,
-      "gain_pct": 865.3,
+      "market": 4537.77,
+      "value": 4537.77,
+      "gain": 4067.82,
+      "gain_pct": 865.6,
       "spread_pct": 14.0,
       "flags": []
     },
@@ -2129,8 +2129,8 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/516576_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 623.04,
-          "unit_price": 103.84,
+          "price": 620.34,
+          "unit_price": 103.39,
           "multiplier": 6,
           "basis": "market",
           "low": 90.0,
@@ -2152,11 +2152,11 @@
           "counted": true
         }
       },
-      "market": 576.48,
-      "value": 576.48,
-      "gain": 361.53,
-      "gain_pct": 168.2,
-      "spread_pct": 16.2,
+      "market": 575.13,
+      "value": 575.13,
+      "gain": 360.18,
+      "gain_pct": 167.6,
+      "spread_pct": 15.7,
       "flags": []
     },
     {
@@ -2208,12 +2208,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/528057_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 883.5,
-          "unit_price": 147.25,
+          "price": 887.16,
+          "unit_price": 147.86,
           "multiplier": 6,
           "basis": "market",
           "low": 142.99,
-          "mid": 155.99,
+          "mid": 157.99,
           "url": "https://www.tcgplayer.com/product/528057/pokemon-sv-paldean-fates-paldean-fates-tin-great-tusk-ex",
           "matched_name": "6 \u00d7 Paldean Fates Tin [Great Tusk ex]",
           "confidence": 1.0,
@@ -2221,10 +2221,10 @@
         },
         "cardmarket": null
       },
-      "market": 883.5,
-      "value": 883.5,
-      "gain": 743.55,
-      "gain_pct": 531.3,
+      "market": 887.16,
+      "value": 887.16,
+      "gain": 747.21,
+      "gain_pct": 533.9,
       "spread_pct": null,
       "flags": []
     },
@@ -2242,12 +2242,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/512821_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 283.3,
-          "unit_price": 283.3,
+          "price": 284.07,
+          "unit_price": 284.07,
           "multiplier": 1,
           "basis": "market",
-          "low": 277.29,
-          "mid": 329.98,
+          "low": 277.64,
+          "mid": 330.0,
           "url": "https://www.tcgplayer.com/product/512821/pokemon-sv04-paradox-rift-paradox-rift-booster-box",
           "matched_name": "Paradox Rift Booster Box",
           "confidence": 1.0,
@@ -2265,11 +2265,11 @@
           "counted": true
         }
       },
-      "market": 255.0,
-      "value": 255.0,
-      "gain": 175.05,
-      "gain_pct": 218.9,
-      "spread_pct": 22.2,
+      "market": 255.38,
+      "value": 255.38,
+      "gain": 175.43,
+      "gain_pct": 219.4,
+      "spread_pct": 22.5,
       "flags": []
     },
     {
@@ -2286,12 +2286,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/593355_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1332.9,
-          "unit_price": 133.29,
+          "price": 1438.6,
+          "unit_price": 143.86,
           "multiplier": 10,
           "basis": "market",
           "low": 111.99,
-          "mid": 198.5,
+          "mid": 199.99,
           "url": "https://www.tcgplayer.com/product/593355/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box",
           "matched_name": "10 \u00d7 Prismatic Evolutions Elite Trainer Box",
           "confidence": 1.0,
@@ -2309,11 +2309,11 @@
           "counted": true
         }
       },
-      "market": 1421.57,
-      "value": 1421.57,
-      "gain": 756.62,
-      "gain_pct": 113.8,
-      "spread_pct": 12.5,
+      "market": 1474.42,
+      "value": 1474.42,
+      "gain": 809.47,
+      "gain_pct": 121.7,
+      "spread_pct": 4.9,
       "flags": []
     },
     {
@@ -2330,12 +2330,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/600518_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2238.5,
-          "unit_price": 89.54,
+          "price": 2375.25,
+          "unit_price": 95.01,
           "multiplier": 25,
           "basis": "market",
-          "low": 74.97,
-          "mid": 100.0,
+          "low": 81.99,
+          "mid": 109.99,
           "url": "https://www.tcgplayer.com/product/600518/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle",
           "matched_name": "25 \u00d7 Prismatic Evolutions Booster Bundle",
           "confidence": 1.0,
@@ -2353,11 +2353,11 @@
           "counted": true
         }
       },
-      "market": 2163.48,
-      "value": 2163.48,
-      "gain": 913.53,
-      "gain_pct": 73.1,
-      "spread_pct": 6.9,
+      "market": 2231.86,
+      "value": 2231.86,
+      "gain": 981.91,
+      "gain_pct": 78.6,
+      "spread_pct": 12.8,
       "flags": []
     },
     {
@@ -2374,8 +2374,8 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/610931_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1231.62,
-          "unit_price": 205.27,
+          "price": 1226.7,
+          "unit_price": 204.45,
           "multiplier": 6,
           "basis": "market",
           "low": 179.99,
@@ -2397,11 +2397,11 @@
           "counted": true
         }
       },
-      "market": 1208.16,
-      "value": 1208.16,
-      "gain": 193.21,
-      "gain_pct": 19.0,
-      "spread_pct": 3.9,
+      "market": 1205.7,
+      "value": 1205.7,
+      "gain": 190.75,
+      "gain_pct": 18.8,
+      "spread_pct": 3.5,
       "flags": []
     },
     {
@@ -2418,8 +2418,8 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/610931_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 205.27,
-          "unit_price": 205.27,
+          "price": 204.45,
+          "unit_price": 204.45,
           "multiplier": 1,
           "basis": "market",
           "low": 179.99,
@@ -2441,11 +2441,11 @@
           "counted": true
         }
       },
-      "market": 201.36,
-      "value": 402.72,
-      "gain": 62.82,
-      "gain_pct": 18.5,
-      "spread_pct": 3.9,
+      "market": 200.95,
+      "value": 401.9,
+      "gain": 62.0,
+      "gain_pct": 18.2,
+      "spread_pct": 3.5,
       "flags": []
     },
     {
@@ -2462,12 +2462,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/610930_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1380.2,
-          "unit_price": 138.02,
+          "price": 1376.2,
+          "unit_price": 137.62,
           "multiplier": 10,
           "basis": "market",
           "low": 129.99,
-          "mid": 149.93,
+          "mid": 148.95,
           "url": "https://www.tcgplayer.com/product/610930/pokemon-sv09-journey-together-journey-together-elite-trainer-box",
           "matched_name": "10 \u00d7 Journey Together Elite Trainer Box",
           "confidence": 1.0,
@@ -2485,11 +2485,11 @@
           "counted": true
         }
       },
-      "market": 1162.55,
-      "value": 1162.55,
-      "gain": 562.6,
-      "gain_pct": 93.8,
-      "spread_pct": 37.4,
+      "market": 1160.55,
+      "value": 1160.55,
+      "gain": 560.6,
+      "gain_pct": 93.4,
+      "spread_pct": 37.2,
       "flags": [
         "sources_disagree"
       ]
@@ -2513,7 +2513,7 @@
           "multiplier": 6,
           "basis": "market",
           "low": 5.0,
-          "mid": 70.31,
+          "mid": 70.0,
           "url": "https://www.tcgplayer.com/product/625952/pokemon-miscellaneous-cards-and-products-cynthias-garchomp-ex-premium-collection",
           "matched_name": "6 \u00d7 Cynthia's Garchomp ex Premium Collection",
           "confidence": 1.0,
@@ -2552,12 +2552,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/625670_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1694.75,
-          "unit_price": 67.79,
+          "price": 1671.5,
+          "unit_price": 66.86,
           "multiplier": 25,
           "basis": "market",
-          "low": 53.0,
-          "mid": 76.45,
+          "low": 55.0,
+          "mid": 79.98,
           "url": "https://www.tcgplayer.com/product/625670/pokemon-sv10-destined-rivals-destined-rivals-booster-bundle",
           "matched_name": "25 \u00d7 Destined Rivals Booster Bundle",
           "confidence": 1.0,
@@ -2575,11 +2575,11 @@
           "counted": true
         }
       },
-      "market": 1710.99,
-      "value": 1710.99,
-      "gain": -88.96,
-      "gain_pct": -4.9,
-      "spread_pct": 1.9,
+      "market": 1699.37,
+      "value": 1699.37,
+      "gain": -100.58,
+      "gain_pct": -5.6,
+      "spread_pct": 3.3,
       "flags": []
     },
     {
@@ -2596,12 +2596,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/624679_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2195.76,
-          "unit_price": 365.96,
+          "price": 2187.9,
+          "unit_price": 364.65,
           "multiplier": 6,
           "basis": "market",
-          "low": 355.0,
-          "mid": 499.97,
+          "low": 359.0,
+          "mid": 499.95,
           "url": "https://www.tcgplayer.com/product/624679/pokemon-sv10-destined-rivals-destined-rivals-booster-box",
           "matched_name": "6 \u00d7 Destined Rivals Booster Box",
           "confidence": 1.0,
@@ -2619,11 +2619,11 @@
           "counted": true
         }
       },
-      "market": 1989.81,
-      "value": 3979.62,
-      "gain": 809.72,
-      "gain_pct": 25.5,
-      "spread_pct": 20.7,
+      "market": 1985.88,
+      "value": 3971.76,
+      "gain": 801.86,
+      "gain_pct": 25.3,
+      "spread_pct": 20.3,
       "flags": []
     },
     {
@@ -2640,12 +2640,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/624679_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 2195.76,
-          "unit_price": 365.96,
+          "price": 2187.9,
+          "unit_price": 364.65,
           "multiplier": 6,
           "basis": "market",
-          "low": 355.0,
-          "mid": 499.97,
+          "low": 359.0,
+          "mid": 499.95,
           "url": "https://www.tcgplayer.com/product/624679/pokemon-sv10-destined-rivals-destined-rivals-booster-box",
           "matched_name": "6 \u00d7 Destined Rivals Booster Box",
           "confidence": 1.0,
@@ -2663,11 +2663,11 @@
           "counted": true
         }
       },
-      "market": 1989.81,
-      "value": 3979.62,
-      "gain": 809.72,
-      "gain_pct": 25.5,
-      "spread_pct": 20.7,
+      "market": 1985.88,
+      "value": 3971.76,
+      "gain": 801.86,
+      "gain_pct": 25.3,
+      "spread_pct": 20.3,
       "flags": []
     },
     {
@@ -2684,12 +2684,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/630689_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1494.1,
-          "unit_price": 149.41,
+          "price": 1513.3,
+          "unit_price": 151.33,
           "multiplier": 10,
           "basis": "market",
           "low": 140.0,
-          "mid": 162.6,
+          "mid": 164.61,
           "url": "https://www.tcgplayer.com/product/630689/pokemon-sv-white-flare-white-flare-elite-trainer-box",
           "matched_name": "10 \u00d7 White Flare Elite Trainer Box",
           "confidence": 1.0,
@@ -2707,11 +2707,11 @@
           "counted": true
         }
       },
-      "market": 1342.34,
-      "value": 2684.68,
-      "gain": 284.78,
-      "gain_pct": 11.9,
-      "spread_pct": 22.6,
+      "market": 1351.93,
+      "value": 2703.86,
+      "gain": 303.96,
+      "gain_pct": 12.7,
+      "spread_pct": 23.9,
       "flags": []
     },
     {
@@ -2728,12 +2728,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/630686_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1624.1,
-          "unit_price": 162.41,
+          "price": 1594.1,
+          "unit_price": 159.41,
           "multiplier": 10,
           "basis": "market",
-          "low": 149.99,
-          "mid": 176.25,
+          "low": 158.02,
+          "mid": 177.99,
           "url": "https://www.tcgplayer.com/product/630686/pokemon-sv-black-bolt-black-bolt-elite-trainer-box",
           "matched_name": "10 \u00d7 Black Bolt Elite Trainer Box",
           "confidence": 1.0,
@@ -2751,14 +2751,12 @@
           "counted": true
         }
       },
-      "market": 1434.66,
-      "value": 2869.32,
-      "gain": 469.42,
-      "gain_pct": 19.6,
-      "spread_pct": 26.4,
-      "flags": [
-        "sources_disagree"
-      ]
+      "market": 1419.66,
+      "value": 2839.32,
+      "gain": 439.42,
+      "gain_pct": 18.3,
+      "spread_pct": 24.6,
+      "flags": []
     },
     {
       "key": "unova-victini-illustration-collection-case-6-boxes-black-bolt",
@@ -2779,7 +2777,7 @@
           "multiplier": 6,
           "basis": "market",
           "low": 53.0,
-          "mid": 71.4,
+          "mid": 71.34,
           "url": "https://www.tcgplayer.com/product/630615/pokemon-sv-black-bolt-unova-victini-illustration-collection",
           "matched_name": "6 \u00d7 Unova Victini Illustration Collection",
           "confidence": 1.0,
@@ -2808,12 +2806,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/692939_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 184.09,
-          "unit_price": 184.09,
+          "price": 180.39,
+          "unit_price": 180.39,
           "multiplier": 1,
           "basis": "market",
-          "low": 168.83,
-          "mid": 210.0,
+          "low": 174.99,
+          "mid": 211.5,
           "url": "https://www.tcgplayer.com/product/692939/pokemon-me05-pitch-black-pitch-black-booster-box",
           "matched_name": "Pitch Black Booster Box",
           "confidence": 1.0,
@@ -2831,11 +2829,11 @@
           "counted": true
         }
       },
-      "market": 182.01,
-      "value": 364.02,
-      "gain": -255.28,
-      "gain_pct": -41.2,
-      "spread_pct": 2.3,
+      "market": 180.16,
+      "value": 360.32,
+      "gain": -258.98,
+      "gain_pct": -41.8,
+      "spread_pct": 0.3,
       "flags": []
     },
     {
@@ -2852,12 +2850,12 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/624676_200w.jpg",
       "prices": {
         "tcgplayer": {
-          "price": 1173.4,
-          "unit_price": 117.34,
+          "price": 1167.3,
+          "unit_price": 116.73,
           "multiplier": 10,
           "basis": "market",
           "low": 105.0,
-          "mid": 140.0,
+          "mid": 145.0,
           "url": "https://www.tcgplayer.com/product/624676/pokemon-sv10-destined-rivals-destined-rivals-elite-trainer-box",
           "matched_name": "10 \u00d7 Destined Rivals Elite Trainer Box",
           "confidence": 1.0,
@@ -2875,11 +2873,11 @@
           "counted": true
         }
       },
-      "market": 1169.31,
-      "value": 1169.31,
-      "gain": -30.68,
-      "gain_pct": -2.6,
-      "spread_pct": 0.7,
+      "market": 1166.26,
+      "value": 1166.26,
+      "gain": -33.73,
+      "gain_pct": -2.8,
+      "spread_pct": 0.2,
       "flags": []
     }
   ]
